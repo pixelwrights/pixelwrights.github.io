@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171022">
+  <meta name="description" content="Pixelwrights designs websites, apps and brands for clinics, schools and businesses. Browse packages in INR and discuss your project with Alok Rawat in Lucknow.">
+  <title>Pixelwrights — Websites, apps & digital design by Alok Rawat</title>
+  <link rel="icon" href="icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+  <script defer src="scene.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#main">Pixelwrights</a>
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#examples">Examples</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="button button-outline header-cta" href="#contact">Start a project</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <picture class="hero-visual" aria-hidden="true">
+        <img src="hero-sculpture.webp" srcset="hero-sculpture-small.webp 900w, hero-sculpture.webp 1672w"
+          sizes="100vw" width="1672" height="941" fetchpriority="high" alt="">
+      </picture>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Digital design · Lucknow</p>
+          <h1>Bring your<br>next idea<br>to life.</h1>
+          <p class="hero-intro">Websites, apps and branding for clinics, schools and local businesses.</p>
+          <div class="hero-actions">
+            <a class="button button-accent" href="#contact">Start a project</a>
+            <a class="button button-quiet" href="#services">Explore services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Services &amp; pricing</h2>
+          <p>Find a package for your project, from a one-page website to a mobile app. All prices are starting estimates in INR.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter services"></div>
+        <p id="service-status" class="visually-hidden" role="status"></p>
+        <div id="cards" class="service-grid"></div>
+        <noscript><p><a href="#contact">Ask Alok about packages and pricing.</a></p></noscript>
+        <p class="section-note">We confirm scope, timeline and price before work starts. Domain, hosting, store fees, paid tools and ad spend are separate where applicable.</p>
+      </div>
+    </section>
+
+    <section id="examples" class="examples section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>See what we can <em>build.</em></h2>
+          <p>Explore three design concepts you can use as a starting point for your own brief.</p>
+        </div>
+        <div class="concepts">
+          <article class="concept">
+            <div class="concept-visual clinic" aria-hidden="true">
+              <div class="concept-screen">
+                <div class="screen-bar"><span></span><span></span><span></span></div>
+                <div class="screen-content">
+                  <span class="screen-brand">Willow Dental</span>
+                  <strong>A brighter<br>smile begins<br>here.</strong>
+                  <span class="screen-pill">Request a visit</span>
+                  <i class="clinic-orb"></i>
+                </div>
+              </div>
+            </div>
+            <h3>Clinic website</h3>
+            <p>Give patients one place to find treatments, timings, directions and appointment enquiries.</p>
+            <a class="concept-link pick" data-service="Business website" href="#contact">Discuss a clinic site</a>
+          </article>
+
+          <article class="concept">
+            <div class="concept-visual school" aria-hidden="true">
+              <div class="concept-screen">
+                <div class="screen-bar"><span></span><span></span><span></span></div>
+                <div class="screen-content">
+                  <span class="screen-brand">Fieldnote School</span>
+                  <strong>Room<br>to grow.</strong>
+                  <span class="screen-pill">Admissions guide</span>
+                  <i class="school-steps"><b></b><b></b><b></b></i>
+                </div>
+              </div>
+            </div>
+            <h3>School admissions</h3>
+            <p>Guide families through programmes, eligibility, important dates and a simple admissions enquiry.</p>
+            <a class="concept-link pick" data-service="Business website" href="#contact">Discuss a school site</a>
+          </article>
+
+          <article class="concept">
+            <div class="concept-visual store" aria-hidden="true">
+              <div class="concept-screen">
+                <div class="screen-bar"><span></span><span></span><span></span></div>
+                <div class="screen-content">
+                  <span class="screen-brand">Crumb &amp; Co.</span>
+                  <strong>The weekend<br>cake edit.</strong>
+                  <span class="screen-pill">Explore cakes</span>
+                  <i class="cake"><b></b><b></b><b></b></i>
+                </div>
+              </div>
+            </div>
+            <h3>Bakery storefront</h3>
+            <p>Organise a seasonal catalogue, show sizes and flavours, and collect orders online.</p>
+            <a class="concept-link pick" data-service="Online store" href="#contact">Discuss a storefront</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">How it works</p>
+          <h2>From brief<br>to launch.</h2>
+        </div>
+        <ol class="step-list">
+          <li><span class="step-number" aria-hidden="true">01</span><div><h3>Tell us what you need</h3><p>Send Alok a brief on WhatsApp. Tell us who the project is for, what visitors should do and when you want to launch.</p></div></li>
+          <li><span class="step-number" aria-hidden="true">02</span><div><h3>Agree on the plan</h3><p>Review a written scope with deliverables, milestones, revision rounds and any ongoing costs.</p></div></li>
+          <li><span class="step-number" aria-hidden="true">03</span><div><h3>Review, refine and launch</h3><p>Review the design and test the build together. At handoff, you receive the finished files, agreed access and guidance for everyday updates.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="about" class="about section">
+      <div class="wrap about-layout">
+        <figure class="portrait">
+          <img src="alok-founder.jpg" width="1254" height="1254" loading="lazy" alt="Alok Rawat, founder of Pixelwrights">
+          <figcaption>Alok Rawat <span>Founder &amp; project director</span></figcaption>
+        </figure>
+        <div class="about-copy">
+          <h2>Meet Alok Rawat.</h2>
+          <p>I lead Pixelwrights from Lucknow. Tell me what you want your customers to do, whether that’s book an appointment, apply to a school or order a product. We’ll use that goal to decide what your project needs.</p>
+          <details>
+            <summary>Explore the proposed team</summary>
+            <p class="team-note">Six illustrative profiles for the roles a project can draw on.</p>
+            <ul class="roster">
+              <li><strong>Riya Sharma</strong><span>UI/UX designer</span></li>
+              <li><strong>Arjun Mehta</strong><span>Web developer</span></li>
+              <li><strong>Neha Verma</strong><span>Mobile app developer</span></li>
+              <li><strong>Kabir Singh</strong><span>Brand designer</span></li>
+              <li><strong>Isha Kapoor</strong><span>Content &amp; SEO specialist</span></li>
+              <li><strong>Dev Joshi</strong><span>QA &amp; automation specialist</span></li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq section">
+      <div class="wrap split">
+        <div><h2>Before we start.</h2></div>
+        <div class="questions">
+          <details>
+            <summary>What should I send for a quote?</summary>
+            <p>Your business name, the outcome you need, any existing website, and your preferred budget and launch date. You can include sample sites you like.</p>
+          </details>
+          <details>
+            <summary>Can we start small and add features later?</summary>
+            <p>Yes. A clinic could launch with services and a WhatsApp enquiry link, then add online booking later. We quote the first phase separately so you can decide when to expand.</p>
+          </details>
+          <details>
+            <summary>What happens after handoff?</summary>
+            <p>You receive the agreed files and access. If you want regular checks and small content updates, monthly website maintenance starts at ₹2,999.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section">
+      <div class="wrap split contact-layout">
+        <div>
+          <p class="eyebrow">Start a project</p>
+          <h2>What are you<br>working on?</h2>
+          <p class="contact-intro">Put together a short brief and send it straight to Alok on WhatsApp.</p>
+          <a class="phone" href="https://wa.me/918299093934" aria-label="Chat with Alok on WhatsApp at +91 82990 93934">+91 82990 93934</a>
+        </div>
+
+        <form class="brief" action="https://wa.me/918299093934">
+          <label for="choice">I’m interested in</label>
+          <select id="choice">
+            <option value="">Help me choose</option>
+          </select>
+          <label for="details">A little about your project</label>
+          <textarea id="details" name="text" rows="4" maxlength="1200" placeholder="Your business, the goal and your ideal launch date"></textarea>
+          <button class="button button-accent" type="submit">Continue to WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#main">Pixelwrights</a>
+      <span>Lucknow, Uttar Pradesh</span>
+      <a href="#main">Back to top</a>
+    </div>
+  </footer>
+
+  <template id="service-card">
+    <article class="service-card">
+      <div class="service-top">
+        <span class="service-glyph" aria-hidden="true"></span>
+        <span class="service-category"></span>
+      </div>
+      <h3></h3>
+      <p></p>
+      <div class="service-bottom">
+        <span class="service-cost"><span>From</span><strong></strong></span>
+        <a class="service-link" href="#contact">Enquire</a>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
